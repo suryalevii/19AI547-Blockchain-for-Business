@@ -96,7 +96,7 @@ contract PasswordlessAuthDemo {
 # Expected Output:
 Users can register without a password.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0409f086-3bcb-41f4-bb10-9717dfe4aa1f" />
+
 
 
 
@@ -117,3 +117,6 @@ Uses Ethereum's built-in cryptographic functions.
 Inspired by Web3 login solutions like MetaMask authentication.
 
 # RESULT: 
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0409f086-3bcb-41f4-bb10-9717dfe4aa1f" />
