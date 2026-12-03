@@ -96,6 +96,9 @@ contract PasswordlessAuthDemo {
 # Expected Output:
 Users can register without a password.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0409f086-3bcb-41f4-bb10-9717dfe4aa1f" />
+
+
 
 Users sign a challenge with their private key for authentication.
 
